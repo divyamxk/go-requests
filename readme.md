@@ -4,7 +4,7 @@ A simple, elegant, and user-friendly HTTP client library for Go, inspired by Pyt
 
 [![Go Version](https://img.shields.io/badge/go-%3E%3D1.18-blue.svg)](https://golang.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![Go Report Card](https://goreportcard.com/badge/github.com/divyamxk/go-requests)](https://goreportcard.com/report/github.com/divyamxk/go-requests)
+[![Go Report Card](https://goreportcard.com/badge/github.com/dvmxk/go-requests)](https://goreportcard.com/report/github.com/dvmxk/go-requests)
 
 ## ✨ Features
 
@@ -20,7 +20,7 @@ A simple, elegant, and user-friendly HTTP client library for Go, inspired by Pyt
 ## 📦 Installation
 
 ```bash
-go get github.com/divyamxk/go-requests
+go get github.com/dvmxk/go-requests
 ```
 
 ## 🚀 Quick Start
@@ -34,11 +34,11 @@ import (
     "fmt"
     "log"
     
-    "github.com/divyamxk/go-requests"
+    "github.com/dvmxk/go-requests"
 )
 
 func main() {
-    response, err := requests.Get("https://httpbin.org/get", nil)
+    response, err := requests.Get("https://example.com/", nil)
     if err != nil {
         log.Fatal(err)
     }
@@ -57,7 +57,7 @@ import (
     "fmt"
     "log"
     
-    "github.com/divyamxk/go-requests"
+    "github.com/dvmxk/go-requests"
 )
 
 func main() {
@@ -71,7 +71,7 @@ func main() {
         Json: data,
     }
     
-    response, err := requests.Post("https://httpbin.org/post", params)
+    response, err := requests.Post("https://example.com/", params)
     if err != nil {
         log.Fatal(err)
     }
@@ -95,7 +95,7 @@ params := &requests.Params{
     Data: formData,
 }
 
-response, err := requests.Post("https://httpbin.org/post", params)
+response, err := requests.Post("https://example.com/", params)
 ```
 
 ### Custom Headers and Cookies
@@ -111,7 +111,7 @@ params := &requests.Params{
     },
 }
 
-response, err := requests.Get("https://api.example.com/data", params)
+response, err := requests.Get("https://example.com/", params)
 ```
 
 ### Using Sessions
@@ -232,8 +232,7 @@ Contributions are welcome!
 **Simple Contribution Steps:**
 1. Fork this repository
 2. Make your changes
-3. Test that it still works: `go test ./...`
-4. Submit a Pull Request with a clear description
+3. Submit a Pull Request with a clear description
 
 I'll do my best to review and respond to contributions.
 
@@ -248,7 +247,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 📞 Support
 
-If you have any questions or run into issues, please [open an issue](https://github.com/divyamxk/go-requests/issues) on GitHub.
+If you have any questions or run into issues, please [open an issue](https://github.com/dvmxk/go-requests/issues) on GitHub.
 
 ---
 
